@@ -7,3 +7,4 @@ Crab-Bot Terms of Service
 git https://github.com/Iankulani/Crab-Bot-Terms-of-Service.git
 cd Crab-Bot-Terms-of-Service
 ```  
+# 🌠 Star History
